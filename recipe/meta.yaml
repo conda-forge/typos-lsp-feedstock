@@ -1,4 +1,4 @@
-{% set version = "0.1.58" %}
+{% set version = "0.1.59" %}
 
 package:
   name: typos-lsp
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/tekumara/typos-lsp/archive/v{{ version }}.tar.gz
-  sha256: cece3ab47c2c54aebb57cebe6cc3511e7391f7482145fb34f581d81f6f8d1f2e
+  sha256: 296a7313de5b9fbe9b4baaeaa13590c8d3da6670878a4c65e752650da9735f83
 
 build:
   number: 0
